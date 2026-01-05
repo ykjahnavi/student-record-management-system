@@ -4,7 +4,7 @@ public class Student {
     private int age;
     private String course;
 
-    // Constructor
+    
     public Student(int id, String name, int age, String course) {
         this.id = id;
         this.name = name;
@@ -12,7 +12,7 @@ public class Student {
         this.course = course;
     }
 
-    // Getters
+    
     public int getId() {
         return id;
     }
@@ -29,7 +29,7 @@ public class Student {
         return course;
     }
 
-    // Setters
+    
     public void setName(String name) {
         this.name = name;
     }
@@ -42,11 +42,12 @@ public class Student {
         this.course = course;
     }
 
-    // Display student details
+    
     public void displayStudent() {
         System.out.println("ID: " + id +
                            ", Name: " + name +
                            ", Age: " + age +
                            ", Course: " + course);
     }
+
 }
