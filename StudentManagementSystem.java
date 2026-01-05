@@ -41,7 +41,7 @@ public class StudentManagementSystem {
         }
     }
 
-    // Add Student
+   
     static void addStudent() {
         System.out.print("Enter ID: ");
         int id = sc.nextInt();
@@ -61,7 +61,7 @@ public class StudentManagementSystem {
         System.out.println("Student added successfully!");
     }
 
-    // View Students
+    
     static void viewStudents() {
         if (students.isEmpty()) {
             System.out.println("No student records found.");
@@ -74,7 +74,7 @@ public class StudentManagementSystem {
         }
     }
 
-    // Update Student
+    
     static void updateStudent() {
         System.out.print("Enter Student ID to update: ");
         int id = sc.nextInt();
@@ -99,7 +99,7 @@ public class StudentManagementSystem {
         System.out.println("Student not found!");
     }
 
-    // Delete Student
+    
     static void deleteStudent() {
         System.out.print("Enter Student ID to delete: ");
         int id = sc.nextInt();
@@ -113,4 +113,5 @@ public class StudentManagementSystem {
         }
         System.out.println("Student not found!");
     }
+
 }
